@@ -50,7 +50,7 @@ Clone the repo from Github:
 3. clone the repository (you may be prompted to enter your github user/password)
 ```bash
 git clone https://github.com/netcreateorg/netcreate-itest.git
-cd netcreate-2018
+cd netcreate-itest
 ```
 4. switch to the dev branch: `git checkout dev`
 5. enter the build folder: `cd build`
@@ -62,7 +62,7 @@ This should load all the dependencies from the Internet. It may take several min
 
 Before you run Net.Create for the first time, you also need to create a `runtime` directory in the `build` directory, which contains your individual user data and template files. The install process does not automatically create this directory.
 
-1. enter `cd ~/dev/netcreate-2018/build/`
+1. enter `cd ~/dev/netcreate-itest/build/`
 2. enter `mkdir runtime`
 
 The template and data files for any networks you create are stored in this runtime folder. 
@@ -71,7 +71,7 @@ The template and data files for any networks you create are stored in this runti
 
 To run the project from the `build` directory.
 
-- open **Terminal** and `cd` to the project's `build` directory (e.g. `cd ~/dev/netcreate-2018/build`
+- open **Terminal** and `cd` to the project's `build` directory (e.g. `cd ~/dev/netcreate-itest/build`
 - enter `./nc.js --dataset=MyNetwork` where "MyNetwork" is either the name of a network with existing loki/template files in the runtime directory or a new network for which you would like to create these files. See the [User Guide](User-Guide) for more information.
     * Deprecated: To run a default network, use `npm run dev`. The template/loki files for a default network will not be automatically created and this command will likely return `error: Initialization error - Cannot find module` response and Net.Create will not run.
 - open Chrome on the same computer and browse to **localhost:3000**

@@ -1,4 +1,4 @@
-### 001 Tool Selection [6ab5fd94](/daveseah/netcreate-2018/commit/6ab5fd944ecdf0f5e02af77d0d145d0f664a3f49)
+### 001 Tool Selection [6ab5fd94](https://github.com/netcreateorg/netcreate-2018/commit/6ab5fd944ecdf0f5e02af77d0d145d0f664a3f49)
 
 **SUMMARY:** Selected `brunch` as build tool, using `React` as our component framework.
 
@@ -10,7 +10,7 @@ I briefly toyed with **replacing React with HyperApp**, which is much smaller an
 
 After a few hours of massaging things into place, we now have a skeleton build system in place with Brunch that will compile from our source directories, launch a server, and handle livereload in the browser as source files change. I also have stub javascript modules and React components, which use Brunch's module approach (replaces **requirejs**, which by many accounts is going the way of the dodo). With this base in place and working predictably, I can start adding additional libraries and build-out the skeleton webapp itself.
 
-### 002 Adding Client Libraries [cc7ef5934](/daveseah/netcreate-2018/commit/cc7ef5934d543949fd1ac04b7468b3e4735b1d10)
+### 002 Adding Client Libraries [cc7ef5934](https://github.com/netcreateorg/netcreate-2018/commit/cc7ef5934d543949fd1ac04b7468b3e4735b1d10)
 
 **SUMMARY:** Added Bootstrap 4.0.0 and dependencies Popper, jQuery to NetCreate as CDN libraries because this seemed more efficient.
 
@@ -18,19 +18,19 @@ With the module system in place, I wanted to add the **Bootstrap 4.0.0 CSS Frame
 
 On disadvantage of using the jquery and bootstrap npm packages is that they are HUGE and have many dependencies when you do an `npm install`. I wasn't in the mood to deal with it, so I made **static copies** of bootstrap, popper, jquery javascript AND css by going to the Bootstrap 4 example page (make sure you don't go to the alpha version, since the syntax has changed on release). Then I stuffed them into the `vendor` folder. Brunch is smart enough to combine the js and css into the `joinTo` props of brunch-config, which point to `nc-lib.js` and `nc-lib.css` files respectively. These are included by `index.html`. 
 
-### 003 Module Reorganization [090eebc3](/daveseah/netcreate-2018/commit/090eebc3dcc6c3e220715e3f3450cf0375ea7b18)
+### 003 Module Reorganization [090eebc3](https://github.com/netcreateorg/netcreate-2018/commit/090eebc3dcc6c3e220715e3f3450cf0375ea7b18)
 
 **SUMMARY:** Reverse decision to use static vendor libraries for `bootstrap` and `jquery`; now using NPM integration feature of `brunch` to include in the library bundle. This seems like a better way to do it.
 
-### 004 Add React, ReactRouter [3f895159](/daveseah/netcreate-2018/commit/3f895159eaddd7b363fc32cc77ad023d9ca6b814)
+### 004 Add React, ReactRouter [3f895159](https://github.com/netcreateorg/netcreate-2018/commit/3f895159eaddd7b363fc32cc77ad023d9ca6b814)
 
 **SUMMARY:** The `init.jsx` file is in the same directory as `init-appshell.jsx`, which draws the main UI. It's now easier to add the menu link AND route information by editing just `init-appshell.jsx`. Rewrite `import` statements (which are used by `webpack` into CommonJS-style `const mod = require('modulename')` calls.
 
-### 005 Determine View and Model Conventions  [53b275c3](/daveseah/netcreate-2018/commit/53b275c3324ba4d3f4b7441cf356ac4bf9608d16)
+### 005 Determine View and Model Conventions  [53b275c3](https://github.com/netcreateorg/netcreate-2018/commit/53b275c3324ba4d3f4b7441cf356ac4bf9608d16)
 
 **SUMMARY:** Can create plain HTML webapps now that still have access to its own instance of the modular system code; these are located in `app/assets/htmldemos`. Full-blown React apps are located in the `view` directory. Edit `init-appshell.jsx` to add routing paths and menu links.
 
-### 005 Determine View and Model Conventions [4e373119](/daveseah/netcreate-2018/commit/4e3731198d2d924b6ea1badfc70fd54e675bf74b)
+### 005 Determine View and Model Conventions [4e373119](https://github.com/netcreateorg/netcreate-2018/commit/4e3731198d2d924b6ea1badfc70fd54e675bf74b)
 
 **SUMMARY:** Add Ben's D3 forcedemo HTML through our system in only five minutes. It lives in `app/assets/htmldemos/d3forcedemo`
 
@@ -46,7 +46,7 @@ In the past, our system design tended to follow the example of Javascript code o
 
 See [EventTarget interface](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget) and [Event interface](https://developer.mozilla.org/en-US/docs/Web/API/Event) for details.
 
-### 007 Conversion to 2-space TABS as SPACES [6397f0a4](/daveseah/netcreate-2018/commit/6397f0a41bd4aed26e539943a1e997e81914dc57)
+### 007 Conversion to 2-space TABS as SPACES [6397f0a4](https://github.com/netcreateorg/netcreate-2018/commit/6397f0a41bd4aed26e539943a1e997e81914dc57)
 
 **SUMMARY:** We're using spaces as tabs, with a tab size of 2. It's possible to configure SublimeText to make this not-terrible in editing.
 
@@ -61,7 +61,7 @@ There are **SublimeText settings** that fix the "two backspace presses" issue. H
 "draw_white_space": "all",
 "trim_trailing_white_space_on_save": true,
 ```
-Also, we're using [editorconfig](http://editorconfig.org) to help enforce the tabsize/tabstyle standard as defined in the [.editorconfig](/daveseah/netcreate-2018/blob/6397f0a41bd4aed26e539943a1e997e81914dc57/build/.editorconfig) file
+Also, we're using [editorconfig](http://editorconfig.org) to help enforce the tabsize/tabstyle standard as defined in the [.editorconfig](https://github.com/netcreateorg/netcreate-2018/blob/6397f0a41bd4aed26e539943a1e997e81914dc57/build/.editorconfig) file
 
 ### 008 Unified EventEmitter and MessageEmitter
 
