@@ -5,7 +5,7 @@ This is outdated documentation from version 1.3 circa 2020.  See [Using Template
 
 # Using Templates (v1.3)
 
-(This duplicates some of the information on https://github.com/netcreateorg/netcreate-2018/wiki/User-Guide -- the "Using Templates" section should be removed from User Guide and linked here)
+(User-Guide -- the "Using Templates" section should be removed from User Guide and linked here)
 
 [This should be rewritten for developers, advanced users, and novice users]
 
