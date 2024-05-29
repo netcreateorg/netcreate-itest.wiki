@@ -182,7 +182,7 @@ Rough history of changes:
 
 ## v1.3 TOML Template Format
 
-See [#194](https://github.com/netcreateorg/netcreate-itest/pull/194)
+See [#194](../pull/194)
 
 As of version 1.4 (March 2022), the new template format now uses TOML, not JSON.  The [[TOML](https://toml.io/en/)](https://toml.io/en/) format is a much more human-friendly file format for settings.
 

@@ -61,7 +61,7 @@ There are **SublimeText settings** that fix the "two backspace presses" issue. H
 "draw_white_space": "all",
 "trim_trailing_white_space_on_save": true,
 ```
-Also, we're using [editorconfig](http://editorconfig.org) to help enforce the tabsize/tabstyle standard as defined in the [.editorconfig](https://github.com/netcreateorg/netcreate-2018/blob/6397f0a41bd4aed26e539943a1e997e81914dc57/build/.editorconfig) file
+Also, we're using [editorconfig](http://editorconfig.org) to help enforce the tabsize/tabstyle standard as defined in the [.editorconfig](../blob/dev/.editorconfig) file
 
 ### 008 Unified EventEmitter and MessageEmitter
 
