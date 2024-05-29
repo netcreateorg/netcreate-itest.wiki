@@ -17,7 +17,7 @@ If no database or template is found, it will create a new one with that name.
 
 If you want to back up your data, back up the files in `build/runtime`.
 
-See [Pull Request #67](https://github.com/netcreateorg/netcreate-itest/pull/67) for more information.
+See [Pull Request #67](https://github.com/daveseah/netcreate-2018/pull/67) for more information.
 
 # Setting Up Users
 
@@ -28,7 +28,7 @@ To generate access tokens:
 3. Type `ncMakeTokens('class','project','dataset',30)` -- where `class ` is a short designation of class name, `project` is any project name, 'dataset' is the name of the loki/template file you're working with, and 30 is the number of tokens you want to generate. e.g. `ncMakeTokens('hist101','tacitus','Tacitus',50)`
 4. Copy the list of tokens output in the console and hand them out to students. 
 
-See [Pull Request #32](https://github.com/netcreateorg/netcreate-itest/pull/32) for more information.
+See [Pull Request #32](https://github.com/daveseah/netcreate-2018/pull/32) for more information.
 
 # Admin Mode
 
@@ -49,7 +49,7 @@ To save the data from the last run to publish on a standalone read-only web serv
 5. copy the files in `build/public` to your web server.
 6. point your browser to the web server to view the data.
 
-See [Pull Request #46](https://github.com/netcreateorg/netcreate-itest/pull/46) for more information.
+See [Pull Request #46](https://github.com/daveseah/netcreate-2018/pull/46) for more information.
 
 ### Loading Data in Standalone Mode
 

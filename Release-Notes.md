@@ -1,1 +1,1 @@
-See GitHub's [Releases](https://github.com/netcreateorg/netcreate-itest/releases) Page.
+See GitHub's [Releases](https://github.com/daveseah/netcreate-2018/releases) Page.
