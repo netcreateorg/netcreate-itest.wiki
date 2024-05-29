@@ -71,23 +71,23 @@ This looks much more compact, and the great thing is that **program execution ha
 There is more to say about how Promises actually work, including error handling and how to convert old-style callbacks into new Promises. A Promise is sort of like a magic asynchronous task queue that implements chains of "success" and "failure" functions that execute one-after-the other. It makes it possible to write asynchronous code by avoiding nested callback "pyramid of doom".
 
 ---
-MORE RAW NOTES
-```
-> To make a UNISYS MESSAGE CALL
+## MORE RAW NOTES
+
+### To make a UNISYS MESSAGE CALL
 
     // MOD was created with UNISYS.NewModule('name');
     // MOD.Call() returns a Promise
-    MOD.Call('MESSAGENAME', data).then((data)=>{
+    MOD.Call('MESSAGENAME', data).then((data)=###{
       // data received back
     })
-    .catch((data)=>{
+    .catch((data)=###{
       // error occurs if MESSAGENAME doesn't exist
       // or if there are more than one handler
     });
 
-> To make a UNISYS MESSAGE CALL that has MULTIPLE IMPLEMENTORS
+### To make a UNISYS MESSAGE CALL that has MULTIPLE IMPLEMENTORS
 
-    MOD.CallCollect('MESSAGENAME',data).then((result)=>{
+    MOD.CallCollect('MESSAGENAME',data).then((result)=###{
       // result contains the results from ALL
       // implementors of this event across the network
       // as a list of data objects
@@ -98,21 +98,21 @@ MORE RAW NOTES
     // with UNISYS, so name them accordingly for
     // uniqueness!
 
-> To make a UNISYS MESSAGE CHAIN CALL with Promises
+### To make a UNISYS MESSAGE CHAIN CALL with Promises
 
     // MOD was created with UNISYS.NewModule('name');
     // MOD.Call() returns a Promise
     MOD.Call('MESSAGENAME', data) // returns a Promise
-    .then((data)=>{
+    .then((data)=###{
       // do something cool
       return data;
     })
-    .then(data)=>{
+    .then(data)=###{
       // data is passed from previous
       // do something else cool
     });
 
-> To make a UNISYS MESSAGE CHAIN CALL with async/await
+### To make a UNISYS MESSAGE CHAIN CALL with async/await
 
     // MOD was created with UNISYS.NewModule('name');
     // MOD.Call() returns a Promise
@@ -134,26 +134,26 @@ MORE RAW NOTES
     // run the executor function IMMEDIATELY, so if it depends
     // on values set outside the function there may be weirdness
 
-> To BROADCAST A UNISYS MESSAGE
+### To BROADCAST A UNISYS MESSAGE
     // MOD was created with UNISYS.NewModule('name');
     // MOD.Broadcast() returns a Promise
     MOD.Broadcast('MESSAGENAME',data); // sends out a message to all listeners
 
-> To HANDLE EVENT across the entire webapp
+### To HANDLE EVENT across the entire webapp
 
     // MOD was created with UNISYS.NewModule('name');
-    MOD.On('EVENTNAME',(data)=>{
+    MOD.On('EVENTNAME',(data)=###{
       // event handler
     });
     // note that events do not have "duration", so they don't chain
     // the way a promise chain would
 
-> To INVOKE EVENT across the entire webapp
+### To INVOKE EVENT across the entire webapp
 
     // MOD was created with UNISYS.NewModule('name');
     MOD.Emit('EVENTNAME',data);
 
-> To implement EVENTS AS SEQUENCEABLE PROGRAM CALLS
+### To implement EVENTS AS SEQUENCEABLE PROGRAM CALLS
   Promises can be used to fire START and STOP events on local objects.
   Promises can also queue additional success/fail conditions.
   Thinking of EVENTS as something happened and then MESSAGES as the action-oriented aspect
@@ -165,18 +165,18 @@ MORE RAW NOTES
   An action queue is the animation languages where you can load a series of named actions
   that use update cycles in a gameloop. This is a different thing though.
 
-> Component UNISYS data binding
+### Component UNISYS data binding
   Components register named UISTATE objects with UNISYS
   .. multiple instances of a type of component should be in a list
   .. user interface "mode" is a UISTATE property
   Component registers for named UISTATE updates to redraw UI, calling local SetState() to redraw
   Component updates self through setState(), and updates UISTATE through another SetState() call
 
-> Non-Component UNISYS data binding
+### Non-Component UNISYS data binding
   Module registers for changes to named UISTATE objects
   Module changes UISTATE through SetState() call
 
-> APPSTATE and LIFECYCLE higher-order data binding
+### APPSTATE and LIFECYCLE higher-order data binding
   There is GLOBAL APP STATE (data) that can be managed by UNISYS
   There is also LIFECYCLE APP STATE that is loaded/changed by entering/exciting lifecycles
   Certain operations may be affected by the user interface mode and other settings, so need a way to check
@@ -187,5 +187,4 @@ MORE RAW NOTES
   Use javascript Set() and Map() and WeakMap() to implement these modalities
   We'll use similar enter, update, exit terminology
   sets of modes and submodes are a thing too. Some modes may not have all submodes.
-```
 
