@@ -21,7 +21,7 @@ is hard to decrypt. The activity can be part of the code, and it will be case-in
     USER_KEY:   AC1-FLA (linked to GROUP at generation)
 ```
 
-- Access to the unit is in the form of http://appserver.local/unit/UNIT_KEY/USER_KEY
+- Access to the unit is in the form of `http://appserver.local/unit/UNIT_KEY/USER_KEY`
 - There is NO PASSWORD. The USER_KEY is associated with a GROUP_KEY. Just visiting the URL will log you in.
 - The USER_KEY is pregenerated and assigned to a student by teacher, but the student identity is not stored in the database.
 - You can not easily make up your own USER_KEY because it's a self-encrypted key (much like a product key)
@@ -37,7 +37,7 @@ is hard to decrypt. The activity can be part of the code, and it will be case-in
 - Access an ADMIN URL that algorithmically generates a list of USER_KEYs from a seed, so they never have to be stored.
 - The USER_KEYs are created per GROUP
 - A USER_KEY can be used to access any UNIT
-- The keylist is generated for printing from http://appserver.local/admin/unit/UNIT_KEY. **It is up to the teacher** to note which key is assigned to what student, and **the student must remember it**.
+- The keylist is generated for printing from `http://appserver.local/admin/unit/UNIT_KEY`. **It is up to the teacher** to note which key is assigned to what student, and **the student must remember it**.
 
 ## Defining Units and Membership
 

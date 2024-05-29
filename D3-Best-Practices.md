@@ -27,31 +27,31 @@ So far, I think there are several keys to understanding how D3 works:
 ## D3 and D3.Selection Methods (WIP)
 ```
 // D3
-SelNew      select (selector)  - return first match in root doc
-SelNew      selectAll (selector) - return all matches in root doc
+SelNew      select (selector) // return first match in root doc
+SelNew      selectAll (selector) // return all matches in root doc
 
 // Selection
-SelModNew   select (subSelector) - return first match in current sel
-SelModNew	selectAll (subSelector) - return all match in current sel
+SelModNew   select (subSelector) // return first match in current sel
+SelModNew	selectAll (subSelector) // return all match in current sel
 
 // selection modifiers 
-SelModNew   filter (match) - return matching elements selection
+SelModNew   filter (match) // return matching elements selection
 
-SelCurrent  data (value, key) - key is identity function. value can also be function
-			datum (value) - get or set data without computing join (?)
+SelCurrent  data (value, key) // key is identity function. value can also be function
+			datum (value) // get or set data without computing join (?)
 
-			enter () - return selection set of new data nodes
-			exit () - return selection set of removed data nodes
-			merge (selection$$1) - apply both update/add (to removed a duplication)
+			enter () // return selection set of new data nodes
+			exit () // return selection set of removed data nodes
+			merge (selection$$1) // apply both update/add (to removed a duplication)
 
-SelModNew   append (name) - 
+SelModNew   append (name)  
 SelModNew   insert (name, before)
 SelModNew   remove ()
 SelModNew   order ()
 SelModNew   sort (compare)
 
-SelCurrent  call (f,args) - invoke func once per element with passed vars
-SelCurrent  each (f) - execute arbitrary code for each
+SelCurrent  call (f,args) // invoke func once per element with passed vars
+SelCurrent  each (f) // execute arbitrary code for each
 
 			nodes ()
 			node ()
@@ -62,7 +62,7 @@ SelCurrent  each (f) - execute arbitrary code for each
 SelCurrent  attr (name, value)
 SelCurrent	style (name, value, priority)
 SelCurrent	property (name, value)
-SelCurrent	classed (name, value) - assign/unassign class 
+SelCurrent	classed (name, value) // assign/unassign class 
 SelCurrent	text (value)
 SelCurrent	html (value)
 

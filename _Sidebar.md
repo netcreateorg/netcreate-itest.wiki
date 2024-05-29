@@ -20,7 +20,7 @@ PROJECT INFO
 - [Design Goals](WIP-System-Overview-for-Demo)
 - [Code Review: Old UI Dataflow](Review-of-AutoCompleteDemo) and followup [UI Dataflow Design](UI-Dataflow-Design)
 - [UNISYS Architecture](UNISYS-Architecture)
-- [User Sessions](Users-Sessions)
+- [User Sessions](User-Sessions)
 - [Developer Reference](Developer-Reference)
 
 ## REFERENCE
