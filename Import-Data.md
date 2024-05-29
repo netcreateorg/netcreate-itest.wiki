@@ -53,7 +53,7 @@ The fields required in the import/export headers are defined via the `exportLabe
 You can rename `exportLabel` fields to match the fields required/used by your external graph application.  For example, if your graph application expects `type` to be labeled as `OPTIONS`, you can set the node `type ` exportLabel to `OPTIONS`.  The labels are case sensitive.
 
 
-## Encoding / Special Characters
+## Encoding and Special Characters
 
 Since we're using `.csv` as the export/import data format, there are a few considerations for encoding:
 
@@ -160,7 +160,5 @@ WARNING: Use this with utmost caution! If someone is actively editing or importi
 
 ---
 
-For more information, see #217.
-
-
+For more information, see [#217](https://github.com/netcreateorg/netcreate-2018/pull/217).
 

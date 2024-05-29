@@ -6,7 +6,7 @@ The original Net.Create data format was based on the Google Fusion export format
 
 With the implementation of exporting, importing, and template improvements, this seemed a natural time to also update the data format.  It would simplify the implementation of those features.
 
-## Features / Changes
+## Features and Changes
 
 ### Mapping Fields
 

@@ -20,7 +20,7 @@ ID,Source,Target,Type,Significance,Date,Citation,Category,Created,Last Updated
 34,22,26,"nearby","","","","","Mon, 01 Nov 2021 14:08:14 GMT","Sat, 19 Mar 2022 20:47:16 GMT"
 ```
 
-## Encoding / Special Characters
+## Encoding and Special Characters
 
 Since we're using `.csv` as the export/import data format, there are a few considerations for encoding:
 

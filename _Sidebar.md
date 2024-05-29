@@ -15,7 +15,7 @@ PROJECT INFO
 - [Decision Log](Decision-Log)
 - [Useful Reading](Informative-Reads)
 
-DESIGN
+## DESIGN
 
 - [Design Goals](WIP-System-Overview-for-Demo)
 - [Code Review: Old UI Dataflow](Review-of-AutoCompleteDemo) and followup [UI Dataflow Design](UI-Dataflow-Design)
@@ -23,7 +23,7 @@ DESIGN
 - [User Sessions](Users-Sessions)
 - [Developer Reference](Developer-Reference)
 
-REFERENCE
+## REFERENCE
 
 - [UNISYS Reference](UNISYS-Reference)
 - [UNISYS Component](UNISYS-Component)

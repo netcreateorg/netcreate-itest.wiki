@@ -7,13 +7,13 @@ Using the "Edit Template" tab in admin mode.
   - [IMPORTANT](#important)
   - [To edit a template](#to-edit-a-template)
   - [Locking Templates](#locking-templates)
-  - ["Edit Node Types" / "Edit Edge Types"](#edit-node-types--edit-edge-types)
-  - ["Edit Current Template"](#edit-current-template)
-    - [Missing Properties: Use "Object Properties"](#missing-properties-use-object-properties)
-  - ["Download Current Template"](#download-current-template)
-  - ["New Template"](#new-template)
-  - ["Import Template"](#import-template)
-  - ["Save" / "Cancel" Buttons](#save--cancel-buttons)
+  - [Edit Node/Edge Types](#edit-node--edge-types)
+  - [Edit Current Template](#edit-current-template)
+  - [Missing Properties: Use "Object Properties"](#missing-properties-use-object-properties)
+  - [Download Current Template](#download-current-template)
+  - [New Template](#new-template)
+  - [Import Template](#import-template)
+  - [Save/Cancel Buttons](#save--cancel-buttons)
 
 ---
 
@@ -54,7 +54,7 @@ Conversely, when you are editing a node or edge, you are not allowed to edit tem
 There is a warning message displayed on the Node/Edge if this occurs.
 
 
-## "Edit Node Types" / "Edit Edge Types"
+## Edit Node/Edge Types
 
 Click on the "Edit Node Types" button to edit the node types defined in the current template.
 Click on the "Edit Edge Types" button to edit the edge types defined in the current template.
@@ -95,7 +95,7 @@ Extra blank labels will be removed when the template is saved.  Only the first b
 - ~~The system automatically adds a "blank default" type option so that Node Types and Edge Types can be set to an un-selected blank state.  This is completely invisible to the user.~~ [DEPRECATED as of 5/2023: The default type is now directly editable, see 'Default "No Type Selected" Type' above.
 
 
-## "Edit Current Template"
+## Edit Current Template
 
 Clicking "Edit Current Template" will open the current template in the json-editor.  You can then change any value in the template, and hit "Save" to save the changes.
 
@@ -117,7 +117,7 @@ In these cases, you CAN actually add the property by clicking on the "Object Pro
 
 This should only allow you to add properties that have been previously defined in the schema.
 
-## "Download Current Template"
+## Download Current Template
 
 Clicking "Download Current Template" will allow you to download the currently loaded template to a file on your local hard disk via your browser.  The file will have the same name as the template file on the server.
 
@@ -126,14 +126,14 @@ The downloaded file is in TOML format.
 You can use this to save backups or as a starting point for defining new templates.
 
 
-## "New Template"
+## New Template
 
 Clicking "New Template" will replace the currently loaded template with a new blank template cloned from the `_default.template.toml` file in `build/app/assets/templates/_default.template.toml`.  If you save the file it will be saved with the name of the current dataset.  E.g. if you had `tacitus.json` open, and clicked "New Template" then saved the changes, you would now have a `tacitus.template.toml` file.
 
 The main use model here is if you are creating a new dataset, try some changes, and decide you don't like them and want to start fresh with a new template, you can do so without quitting and restarting the app and deleting the old template file.
 
 
-## "Import Template"
+## Import Template
 
 Click "Choose File" and then select a `*.template.toml` file to replace the current template file with a new TOML template file.  
 
@@ -144,7 +144,7 @@ NOTE: If you don't click "Save", the imported template will not be applied to th
 This is probably the easiest way to create a new dataset and clone the template from another dataset without restarting the server.
 
 
-## "Save" / "Cancel" Buttons
+## Save/Cancel Buttons
 
 All of the template editors will show a "Cancel" and "Save" buttons once you've started editing.
 
