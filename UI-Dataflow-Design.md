@@ -170,40 +170,40 @@ MOD.Emit('EVENTNAME',data);
 
 ### To implement EVENTS AS SEQUENCEABLE PROGRAM CALLS
 
-Promises can be used to fire START and STOP events on local objects.
-Promises can also queue additional success/fail conditions.
-Thinking of EVENTS as something happened and then MESSAGES as the action-oriented aspect
-might bethe pattern:
-1. detect the event
-2A. do a message sequence
-2B. call "action queues" on modules/objects that support them
-
-An action queue is the animation languages where you can load a series of named actions
-that use update cycles in a gameloop. This is a different thing though.
+Promises can be used to fire START and STOP events on local objects.  
+Promises can also queue additional success/fail conditions.  
+Thinking of EVENTS as something happened and then MESSAGES as the action-oriented aspect  
+might bethe pattern:  
+1. detect the event  
+2A. do a message sequence  
+2B. call "action queues" on modules/objects that support them  
+  
+An action queue is the animation languages where you can load a series of named actions  
+that use update cycles in a gameloop. This is a different thing though.  
 
 ### Component UNISYS data binding
 
-Components register named `UISTATE` objects with UNISYS
-.. multiple instances of a type of component should be in a list
-.. user interface "mode" is a `UISTATE` property
-Component registers for named `UISTATE` updates to redraw UI, calling local `SetState()` to redraw
-Component updates self through `setState()`, and updates `UISTATE` through another `SetState()` call
+Components register named `UISTATE` objects with UNISYS. 
+.. multiple instances of a type of component should be in a list. 
+.. user interface "mode" is a `UISTATE` property. 
+Component registers for named `UISTATE` updates to redraw UI, calling local `SetState()` to redraw. 
+Component updates self through `setState()`, and updates `UISTATE` through another `SetState()` call. 
 
 ### Non-Component UNISYS data binding
 
-Module registers for changes to named UISTATE objects
-Module changes `UISTATE` through `SetState()` call
+Module registers for changes to named UISTATE objects  
+Module changes `UISTATE` through `SetState()` call  
 
 ### APPSTATE and LIFECYCLE higher-order data binding
 
-There is GLOBAL APP STATE (data) that can be managed by UNISYS
-There is also LIFECYCLE APP STATE that is loaded/changed by entering/exciting lifecycles
-Certain operations may be affected by the user interface mode and other settings, so need a way to check
-There are SETS OF MODES that can also be registered with UNISYS
-LIFECYCLE is a special type of MODE
-CHANGES IN MODES can fire HOOKS that change GLOBAL APP STATE and also MODAL APP STATE
-You can set MODE HIEARCHY by retrieving the MODALITIES and setting a new LIST that determines order of logic.
-Use javascript `Set()` and `Map()` and `WeakMap()` to implement these modalities
-We'll use similar enter, update, exit terminology
-sets of modes and submodes are a thing too. Some modes may not have all submodes.
+There is GLOBAL APP STATE (data) that can be managed by UNISYS  
+There is also LIFECYCLE APP STATE that is loaded/changed by entering/exciting lifecycles  
+Certain operations may be affected by the user interface mode and other settings, so need a way to check  
+There are SETS OF MODES that can also be registered with UNISYS  
+LIFECYCLE is a special type of MODE  
+CHANGES IN MODES can fire HOOKS that change GLOBAL APP STATE and also MODAL APP STATE  
+You can set MODE HIEARCHY by retrieving the MODALITIES and setting a new LIST that determines order of logic.  
+Use javascript `Set()` and `Map()` and `WeakMap()` to implement these modalities  
+We'll use similar enter, update, exit terminology  
+sets of modes and submodes are a thing too. Some modes may not have all submodes.  
 
