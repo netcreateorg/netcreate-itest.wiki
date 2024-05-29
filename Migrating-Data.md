@@ -1,6 +1,6 @@
 # Migrating Data
 
-See [PR #285](https://github.com/netcreateorg/netcreate-2018/pull/285)
+See [PR #285](https://github.com/netcreateorg/netcreate-itest/pull/285)
 
 `server-database.js` will now "migrate" graph data as it opens the project file.  It uses parameters defined in the template to determine if migration is necessary and can automatically define missing fields and set default values.  It currently does not do more sophisticated migration (e.g. change a property from one name to another), but these can be easily added.
 

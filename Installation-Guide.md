@@ -91,7 +91,8 @@ Both the server and client sides will listen for a hearbeat from each other ever
 When the dev team releases a code update, you can use **Terminal** to do an update:
 
 - open **Terminal** and `cd` to the project `build` directory.
-- be sure you are in the right "branch" by entering `git status` (we use `dev` for latest test release)
+- be sure you are in the right "branch" by entering `git status` (we use `dev` for latest test release)  
+it should output something like `On branch dev`
 - enter `git pull` to update the source code
 - enter `npm run clean` to erase old compiled files "just in case"
 - Enter `npm ci` in case there are new libraries added
@@ -102,6 +103,6 @@ NOTE: If you have **modified the source code** you will see a warning about losi
 - `git stash push` to keep changes you've made
 - `git reset --hard HEAD` to delete changes FOREVER
 
-NOTE: You can also do the `git pull` through the **SourceTree** app, which provides a GUI that is a little easier to use than the command line. This is what we actually for our day-to-day.
+NOTE: You can also do the `git pull` through the [**SourceTree**](https://www.sourcetreeapp.com/) app, which provides a GUI that is a little easier to use than the command line. This is what we actually for our day-to-day.
 
 You should be able follow the RUN instructions at this point.
