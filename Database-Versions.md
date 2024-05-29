@@ -14,17 +14,17 @@ The old attributes fields have been mapped to root level objects.
 
 NODES
 
-* `node.attributes.Node_Type` => `node.type`
-* `node.attributes["Extra Info"]` => `node.info`
-* `node.attributes.Notes` => `node.notes`
+- `node.attributes.Node_Type` => `node.type`
+- `node.attributes["Extra Info"]` => `node.info`
+- `node.attributes.Notes` => `node.notes`
 
 EDGES
 
-* `edge.attributes.Relationship` => `edge.type`
-* `edge.attributes.Info` => `edge.info`
-* `edge.attributes.Citations` => `edge.citation`
-* `edge.attributes.Notes` => `edge.notes`
-* `edge.attributes.Category` => `edge.category`
+- `edge.attributes.Relationship` => `edge.type`
+- `edge.attributes.Info` => `edge.info`
+- `edge.attributes.Citations` => `edge.citation`
+- `edge.attributes.Notes` => `edge.notes`
+- `edge.attributes.Category` => `edge.category`
 
 
 ### Auto Migration
@@ -44,8 +44,8 @@ Export labels can now be set via Template.  Change the template's `exportLabel` 
 
 ## Implications
 
-* Datasets created in this version of the app will not be backward compatible!  You have to use Version 1.4+ (the code hasn't been tagged 1.4 yet, but will be) to read these datasets.
-* This gets us about halfway towards a system where you can define arbitrary fields in the Template and have NetCreate automatically use them.  e.g. You can add a new `Gender` field in the template and it would be automatically made available in the Node Editor, Node Table, Exports, and Filters.
+- Datasets created in this version of the app will not be backward compatible!  You have to use Version 1.4+ (the code hasn't been tagged 1.4 yet, but will be) to read these datasets.
+- This gets us about halfway towards a system where you can define arbitrary fields in the Template and have NetCreate automatically use them.  e.g. You can add a new `Gender` field in the template and it would be automatically made available in the Node Editor, Node Table, Exports, and Filters.
 
 
 ---

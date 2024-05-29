@@ -10,31 +10,31 @@ NOTE: not writing this for a general audience or explaining terms because that i
 
 ### Development Tools
 
-* Using Brunch.io as our build tool. It's modern and fast, replacing three or four separate tools and simplifying our modular javascript. Specifically it handles transpiling JSX, enabling ES7 features, concatenating source libraries into single files, CommonJS-style module loading in the browser, and live code refresh-and-run features. 
-* Using NPM as our package manager for both server and client side javascript, replacing Bower for client-side management as per current practice.
-* NPM is also now our main script runner, following current practice. These scripts invoke other tools (like Brunch), but the interface is consistent.
-* EditorConfig is used to enforce text encoding, tabbing, and line-ending standards. Requires plugin installation for some text editors, but this keeps our Git repo from flip-flopping between different-but-meaningless whitespace changes.
+- Using Brunch.io as our build tool. It's modern and fast, replacing three or four separate tools and simplifying our modular javascript. Specifically it handles transpiling JSX, enabling ES7 features, concatenating source libraries into single files, CommonJS-style module loading in the browser, and live code refresh-and-run features. 
+- Using NPM as our package manager for both server and client side javascript, replacing Bower for client-side management as per current practice.
+- NPM is also now our main script runner, following current practice. These scripts invoke other tools (like Brunch), but the interface is consistent.
+- EditorConfig is used to enforce text encoding, tabbing, and line-ending standards. Requires plugin installation for some text editors, but this keeps our Git repo from flip-flopping between different-but-meaningless whitespace changes.
 
 ### Main Front-facing Libraries
 
-* Bootstrap 4 is the most recent version of the popular CSS framework. We are using ReactStrap, a set of React components that implement Bootstrap 4-style widgets, which mirrors Bootstrap 4 conventions the React way. This makes writing components much less complicated compared to straight HTML Bootstrap, though there are some conventions (e.g. event handling) that are not immediately clear from the ReactStrap documentations. 
-* React is the popular framework providing a nice way to create a web app GUI. It is relatively simple conceptually, though it is often not concisely explained. While the basic operation of React is straightforward, making it work with other code requires quite a few mental gymnastics.
-* D3 is the visualization library we are using. It is a framework that is somewhat like React in that it creates widgets, but is designed for information graphics rather than user interface components. Because it shares that role with React, they "fight each other" by having different approaches to managing the display. 
+- Bootstrap 4 is the most recent version of the popular CSS framework. We are using ReactStrap, a set of React components that implement Bootstrap 4-style widgets, which mirrors Bootstrap 4 conventions the React way. This makes writing components much less complicated compared to straight HTML Bootstrap, though there are some conventions (e.g. event handling) that are not immediately clear from the ReactStrap documentations. 
+- React is the popular framework providing a nice way to create a web app GUI. It is relatively simple conceptually, though it is often not concisely explained. While the basic operation of React is straightforward, making it work with other code requires quite a few mental gymnastics.
+- D3 is the visualization library we are using. It is a framework that is somewhat like React in that it creates widgets, but is designed for information graphics rather than user interface components. Because it shares that role with React, they "fight each other" by having different approaches to managing the display. 
 
 ### Making Applications inside NetCreate
 
 The NetCreate webapp uses Bootstrap 4, React, and D3 for the visual aspects of the application. Under the hood, we have to get them all to behave with each other by writing an operating system layer. We also need to make it obvious what code runs when, and when certain resources are allowed to be updated. This is made more difficult because of the asynchronous nature of web apps in general; javascript is very much reactive and "event driven", so understanding the events and designing an event management system is another significant challenge.
 
-* NetCreate's underlying code manages system services, the application lifecycle, and communication between components anywhere on the network in a logical manner. This module is called UNISYS by Inquirium, and we're expanding it to help us prototype more quickly by handling the messy stuff.
-* NetCreate's file structure is divided into directories for system code, server code, reusable components, and web app "views". A view is any code that displays something in the browser; you can think of a view as being the user-visible part of a program that's been written for our development environment. There can be multiple views associated with a program, and the NetCreate system can support multiple programs defined in the same environment.
-* NetCreate appears to the user as a web application with a NavBar. Each navigation link points to a View, which renders the associated HTML below the NavBar and loads any associated code. Every View is associated with a directory that contains that associated code and possibly image assets. 
-* To create a new webapp within the system, you can duplicate an existing View folder and add a link to it the main AppShell file. The system is designed to concentrate changes to the minimum number of source files, so it should just work.
+- NetCreate's underlying code manages system services, the application lifecycle, and communication between components anywhere on the network in a logical manner. This module is called UNISYS by Inquirium, and we're expanding it to help us prototype more quickly by handling the messy stuff.
+- NetCreate's file structure is divided into directories for system code, server code, reusable components, and web app "views". A view is any code that displays something in the browser; you can think of a view as being the user-visible part of a program that's been written for our development environment. There can be multiple views associated with a program, and the NetCreate system can support multiple programs defined in the same environment.
+- NetCreate appears to the user as a web application with a NavBar. Each navigation link points to a View, which renders the associated HTML below the NavBar and loads any associated code. Every View is associated with a directory that contains that associated code and possibly image assets. 
+- To create a new webapp within the system, you can duplicate an existing View folder and add a link to it the main AppShell file. The system is designed to concentrate changes to the minimum number of source files, so it should just work.
 
 There are two kinds of Views we support: the default UNISYS view and a special "stand-alone HTML" view. The stand-alone view allows us to support arbitrary javascript code and display it within NetCreate. For example, if someone found a cool D3 demo on the Internet, they could copy it to the special "htmlviews" folder into a subdirectory, add a route to it in the AppShell file, and look at it inside our environment. This is good for several reasons:
 
-* Because it can be any stand-alone HTML+Javascript combination, you don't need to rewrite it so it works inside another program environment. This is quite time consuming because most Javascript example code is written assuming it has complete control over the browser. This lowers friction for collaborators too.
-* It uses NetCreate itself as the collaboration tool in conjunction with GitHub and its pull request model for contributing code. This makes it easier to distribute and compare the same user experience. 
-* Our module system has been tweaked to grant access to UNISYS and all other system services, so you can optionally enhance the demo (with some limits) by loading our modules and using them. The primary example on our mind is using a DATASTORAGE module to provide data to the standalone demo, which is tweaked until it works. Or, contributing programmers who want to visualizing our data can write any Javascript code they want and access our DATASTORAGE module without understanding the complete system. 
+- Because it can be any stand-alone HTML+Javascript combination, you don't need to rewrite it so it works inside another program environment. This is quite time consuming because most Javascript example code is written assuming it has complete control over the browser. This lowers friction for collaborators too.
+- It uses NetCreate itself as the collaboration tool in conjunction with GitHub and its pull request model for contributing code. This makes it easier to distribute and compare the same user experience. 
+- Our module system has been tweaked to grant access to UNISYS and all other system services, so you can optionally enhance the demo (with some limits) by loading our modules and using them. The primary example on our mind is using a DATASTORAGE module to provide data to the standalone demo, which is tweaked until it works. Or, contributing programmers who want to visualizing our data can write any Javascript code they want and access our DATASTORAGE module without understanding the complete system. 
 
 ### Web App Developer Convenience Features
 
@@ -44,12 +44,12 @@ One of the challenges of making a modular system like this is making it possible
 
 There are several major steps we're taking in NetCreate to make this easier to handle, which should result in a more agile prototyping process
 
-* Lifecycle Management
-* Unified Event Triggering System
-* Unified Data Storage
-* Unified Data Passing Conventions
-* Unified State Change Management
-* Unified Network Messaging
+- Lifecycle Management
+- Unified Event Triggering System
+- Unified Data Storage
+- Unified Data Passing Conventions
+- Unified State Change Management
+- Unified Network Messaging
 
 Each of these systems define a way to manage common operations in an application that we've found to be a giant pain in the ass in our past work. We first implemented Unified Network Messaging in the second iteration of STEP, and the other modules are opinionated codifications of best practices that we've evolved.
 

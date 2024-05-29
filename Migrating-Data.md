@@ -35,5 +35,5 @@ label = "Person"
 ```
 
 NOTES:
-* the migration does NOT save the changes until you do something to modify the database and trigger an autosave.
-* if you modify the project template file, you need to reload the project to trigger migration -- a dev hot-reload will not do it.
+- the migration does NOT save the changes until you do something to modify the database and trigger an autosave.
+- if you modify the project template file, you need to reload the project to trigger migration -- a dev hot-reload will not do it.

@@ -65,7 +65,7 @@ Becomes: `http://netcreate.org/SampleNetworks/Package/?dataset=2020-02-06_Tacitu
 
 NOTES:
 
-* To debug standalone mode, use `npm run package:debug` to get live updates
+- To debug standalone mode, use `npm run package:debug` to get live updates
 
 ### Caveats
 

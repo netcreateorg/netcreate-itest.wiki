@@ -4,9 +4,9 @@ The easiest way to set up a CSV file for import is to first export a few nodes/e
 
 For both nodes and edges, you should be able to:
 
-* Add new nodes/edges
-* Partially replace existing nodes/edges
-* Partially replace existing nodes/edges AND add new nodes/edges in the same file
+- Add new nodes/edges
+- Partially replace existing nodes/edges
+- Partially replace existing nodes/edges AND add new nodes/edges in the same file
 
 ## Replacing Existing Nodes and Edges
 During an import, Net.Create uses node and edge ids to match imported data to existing data.  
@@ -57,8 +57,8 @@ You can rename `exportLabel` fields to match the fields required/used by your ex
 
 Since we're using `.csv` as the export/import data format, there are a few considerations for encoding:
 
-* **Carriage returns** are allowed inside of quotes.
-* **Double Quotes** need to be encoded.  If you need to use double quotes, use two of them next to each other. Excel should automatically encode quotes as a double quote when exporting to a CSV file.  NOTE: An extraneous double quote will probably generate a bad header error during import.  Here's an example of a valid and invalid use of quotes:
+- **Carriage returns** are allowed inside of quotes.
+- **Double Quotes** need to be encoded.  If you need to use double quotes, use two of them next to each other. Excel should automatically encode quotes as a double quote when exporting to a CSV file.  NOTE: An extraneous double quote will probably generate a bad header error during import.  Here's an example of a valid and invalid use of quotes:
 
 ```
 ID,Label,Type,Notes,Info,Degrees,Created,Last Updated
@@ -85,16 +85,16 @@ The app provides two levels of validation during import.  When you select a file
 
 Errors Caught:
 
-* Headers in import csv do not match headers defined in template.  (Hide or remove the field in the template to make it not required for import)
-* Node or edge uses an invalid `id`
-* Edge refers to nonexistent source or target node ids
+- Headers in import csv do not match headers defined in template.  (Hide or remove the field in the template to make it not required for import)
+- Node or edge uses an invalid `id`
+- Edge refers to nonexistent source or target node ids
 
 
 
 Errors Not Caught:
 
-* If your data values do not match up to the header values, the system will blindly import the values and you might end up with data matched to the wrong header/field, e.g. "Date" might get matched to "Label".
-* The `row` number that an error is reported on can be thrown off if there are carriage returns in quoted text.
+- If your data values do not match up to the header values, the system will blindly import the values and you might end up with data matched to the wrong header/field, e.g. "Date" might get matched to "Label".
+- The `row` number that an error is reported on can be thrown off if there are carriage returns in quoted text.
 
 
 Troubleshooting
@@ -104,9 +104,9 @@ Oftentimes, bad encoding errors (e.g. mismatched double quotes, extraneous comma
 2. match the non-hidden headers in the template
 ...then you might  try the following to troubleshoot:
 
-* Open the csv in a text editor or Excel to make sure there aren't stray characters.
-* Open the csv in Excel to make sure each record gets is own row.  If not, then you might have some stray carriage returns (usually appearing outside of quoted text).
-* Try deleting everything but the header and one line of data and see if that imports.  If that imports, then the culprit is somewhere within your data encoding.
+- Open the csv in a text editor or Excel to make sure there aren't stray characters.
+- Open the csv in Excel to make sure each record gets is own row.  If not, then you might have some stray carriage returns (usually appearing outside of quoted text).
+- Try deleting everything but the header and one line of data and see if that imports.  If that imports, then the culprit is somewhere within your data encoding.
 
 
 ## Import Report

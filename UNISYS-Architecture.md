@@ -9,9 +9,9 @@ UNISYS was made to simplify the programming for passing data between javascript 
 ### Network Conventions
 
 The SERVER runs on a single machine on the LAN. It functions as:
-* HTTP APPSERVER: distribute WEBAPPs from route /
-* HTTP MEDIASERVER: distribute static media files from route /media
-* UNISYS NETWORK: accept and relay user message packets from devices on the LAN
+- HTTP APPSERVER: distribute WEBAPPs from route /
+- HTTP MEDIASERVER: distribute static media files from route /media
+- UNISYS NETWORK: accept and relay user message packets from devices on the LAN
 
 Services are implemented using the UNISYS protocol, which is implemented on two dedicated ports for messaging and control purposes.
 
@@ -22,8 +22,8 @@ Services are implemented using the UNISYS protocol, which is implemented on two 
 (2) The WEBAPP makes a socket connection to the SERVER and activates its message handler, awaiting U_ADDR assignment.
 
 (3) SERVER detects socket connection, and then:
-* assigns a unique U_ADDR to socket
-* sends a 'NET_CONNECTED' message on socket with U_ADDR
+- assigns a unique U_ADDR to socket
+- sends a 'NET_CONNECTED' message on socket with U_ADDR
 
 > When WEBAPP receives NET_CONNECTED, it can fully participate in UNISYS network communications through the UDATA connection object.
 

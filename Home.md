@@ -20,8 +20,8 @@ If you are contributing code, we ask that you familiarize yourself with our stan
 
 Any bugs, code issues, things that people are going to fix (e.g. css) should probably be initially created as an Issue in the repo. This way:
 
-* all bugs and issues are public and we can all discuss them
-* they are centralized on the repo
+- all bugs and issues are public and we can all discuss them
+- they are centralized on the repo
 
 Trello can still be useful for some task management, but ideally anything with content is kept in Issues with the repo for future reference.
 
@@ -61,8 +61,8 @@ When your feature is completed and accepted via the Pull Request, the branch can
 
 Pull Requests are recommended because:
 
-* They encourage you to document the feature you are adding.
-* They provide a natural public place for discussion and review of a series of commits
+- They encourage you to document the feature you are adding.
+- They provide a natural public place for discussion and review of a series of commits
 
 
 ### 7. Use `npm ci` -- Do NOT commit `package-lock.json`.

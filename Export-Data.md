@@ -24,8 +24,8 @@ ID,Source,Target,Type,Significance,Date,Citation,Category,Created,Last Updated
 
 Since we're using `.csv` as the export/import data format, there are a few considerations for encoding:
 
-* **Carriage returns** are allowed inside of quotes.
-* **Double Quotes** need to be encoded.  If you need to use double quotes, use two of them next to each other. Excel should automatically encode quotes as a double quote when exporting to a CSV file. 
+- **Carriage returns** are allowed inside of quotes.
+- **Double Quotes** need to be encoded.  If you need to use double quotes, use two of them next to each other. Excel should automatically encode quotes as a double quote when exporting to a CSV file. 
 
 
 # How to Export?

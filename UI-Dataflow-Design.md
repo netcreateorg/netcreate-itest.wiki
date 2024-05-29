@@ -6,13 +6,13 @@ In the past we've created modules that handle difficult event-like asynchronous 
 
 There are several patterns that we (will) commonly see in NetCreate:
 
-* Browser Level 2 Event handlers, using `<DOM_Element>.addListener()`
-* Application-defined Events handled by EventEmitter pattern using `UNISYS.On()` and fired using `UNISYS.Emit()`
-* Application Lifecycle Events hooked by `UNISYS.Hook()` (supercedes `SYSLOOP` module)
-* Application State change events via `UNISYS.SetState()` and `UNISYS.OnStateChange()` (supercedes `UISTATE` module)
-* Network Message handlers defined by `UNISYS.RegisterMessage()` and invoked by `UNISYS.Call()` and `UNISYS.Broadcast()`.
-* (TBD) Mode changes events and Setting Sets associated with mode hierarchies
-* (TBD) Stream events (includes WebSockets)
+- Browser Level 2 Event handlers, using `<DOM_Element>.addListener()`
+- Application-defined Events handled by EventEmitter pattern using `UNISYS.On()` and fired using `UNISYS.Emit()`
+- Application Lifecycle Events hooked by `UNISYS.Hook()` (supercedes `SYSLOOP` module)
+- Application State change events via `UNISYS.SetState()` and `UNISYS.OnStateChange()` (supercedes `UISTATE` module)
+- Network Message handlers defined by `UNISYS.RegisterMessage()` and invoked by `UNISYS.Call()` and `UNISYS.Broadcast()`.
+- (TBD) Mode changes events and Setting Sets associated with mode hierarchies
+- (TBD) Stream events (includes WebSockets)
 
 For our own modules that implement API functions of an asynchronous nature, we'll be using both **Promises** and **ES7 asynch/await**. Promises gives us the ability to chain asynchronous operations, whereas Asynch/Await provides an alternative syntax for using Promises that makes code easier to read. 
 

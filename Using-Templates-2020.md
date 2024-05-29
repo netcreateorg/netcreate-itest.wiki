@@ -11,9 +11,9 @@ This is outdated documentation from version 1.3 circa 2020.  See [Using Template
 
 Use the template to set:
 
-* The name of the database to be displayed in the (?) popup
-* A short description of the database to be displayed in the (?) popup
-* Whether a user needs to login to view the graph.  To hide the graph until the user is logged in, set `requireLogin` to true.  If `requireLogin` is missing or `false` (default), then the graph is always visible.  IMPORTANT: In JSON, `"false"` with quotes evaluates to `true`.  So the entry should be:
+- The name of the database to be displayed in the (?) popup
+- A short description of the database to be displayed in the (?) popup
+- Whether a user needs to login to view the graph.  To hide the graph until the user is logged in, set `requireLogin` to true.  If `requireLogin` is missing or `false` (default), then the graph is always visible.  IMPORTANT: In JSON, `"false"` with quotes evaluates to `true`.  So the entry should be:
 
 ```
 "requireLogin": true   // NOTE no quotes around 'true'
@@ -115,18 +115,18 @@ The "Update" definition in the template does not actually create a new field.  I
 
 As such, only the following parameters are valid:
 
-* `displayLabel`
-* `includeInGraphTooltip`
+- `displayLabel`
+- `includeInGraphTooltip`
 
 All other parameters are ignored.
 
 
 ### Tips
 
-* If you edit the template, always check the web console as you load the app to make sure there aren't any errors.  The system should report errors in the template.
+- If you edit the template, always check the web console as you load the app to make sure there aren't any errors.  The system should report errors in the template.
 
-* To load an edited template, you need to restart the app.
+- To load an edited template, you need to restart the app.
 
-* **Locked Out** -- If you are inadvertently locked out of editing templates (e.g. someone was in the middle of editing a template when they lost their connection), you can either:
+- **Locked Out** -- If you are inadvertently locked out of editing templates (e.g. someone was in the middle of editing a template when they lost their connection), you can either:
   a). Reload the server (use the terminal to quit and restart NetCreate), or
   b). Use the `ncUnlockAll()` command in the web console to reset the template locking.  You'll need to reload the page after running this.  USE CAUTION when doing this as you may inadvertently interrupt someone legitimately editing the template.

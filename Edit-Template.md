@@ -19,10 +19,10 @@ Using the "Edit Template" tab in admin mode.
 
 ## IMPORTANT: 
 
-* Only **administrators** can edit templates using `?admin=true`.
-* Editing a template modifies the `*.template.toml`files that are saved on the server.
-* When a template is being edited, Node and Edge editors are disabled.
-* If you're in the middle of editing a Node or Edge, the Template editors will be disabled.
+- Only **administrators** can edit templates using `?admin=true`.
+- Editing a template modifies the `*.template.toml`files that are saved on the server.
+- When a template is being edited, Node and Edge editors are disabled.
+- If you're in the middle of editing a Node or Edge, the Template editors will be disabled.
 
 
 
@@ -35,12 +35,12 @@ Using the "Edit Template" tab in admin mode.
 
 You can edit the current template in a variety of ways:
 
-* Edit Node Type
-* Edit Edge Type
-* Edit Current Template
-* Download Current Template
-* New Template
-* Import Template File
+- Edit Node Type
+- Edit Edge Type
+- Edit Current Template
+- Download Current Template
+- New Template
+- Import Template File
 
 
 ## Locking Templates
@@ -63,23 +63,23 @@ Click on the "Edit Edge Types" button to edit the edge types defined in the curr
 
 You can set:
 
-* `label` of the node/edge type -- This is what is displayed in the Node Editor.
-* `color` of the node/edge type
-* Add new option
-* Remove an existing option
-* Change the order in which the types appear.
+- `label` of the node/edge type -- This is what is displayed in the Node Editor.
+- `color` of the node/edge type
+- Add new option
+- Remove an existing option
+- Change the order in which the types appear.
 
 When you are happy with the changes, click "Save".  The template will be updated, the graph redrawn, and the changes written to the current template file on the server.
 
 What happens when you change the `label`?
 The `label` field determines what is displayed in the popup menu for Type in the Node Editor or Edge Editor.  If you change an existing `label`:
 
-* The updated `label` will appear in the Node Editor / Edge Editor type menu in place of the old label.
-* Any existing node / edge that is using the `label` is not converted.  So if you open any existing node / edge that uses the old `label` in a Node Editor or Edge Editor, it will open with a `blank` type (since the old selection is no longer available for populating the menu).  The node / edge will still the original label information (which you can see if you look at the label in the Node or Edge Table).  You need to manually select and edit the Node and reselect the new label type to change the type.
+- The updated `label` will appear in the Node Editor / Edge Editor type menu in place of the old label.
+- Any existing node / edge that is using the `label` is not converted.  So if you open any existing node / edge that uses the old `label` in a Node Editor or Edge Editor, it will open with a `blank` type (since the old selection is no longer available for populating the menu).  The node / edge will still the original label information (which you can see if you look at the label in the Node or Edge Table).  You need to manually select and edit the Node and reselect the new label type to change the type.
 
 **New "color" setting for Edge Types**
 
-* Colors for edge types was partially defined and implemented previously.  With the template change, it was easy to add the feature.  So now you can define a different line color for each edge type.  Keep in mind the transparency settings will affect how the edge colors appear.
+- Colors for edge types was partially defined and implemented previously.  With the template change, it was easy to add the feature.  So now you can define a different line color for each edge type.  Keep in mind the transparency settings will affect how the edge colors appear.
 
 When editing node types or edge types, if you use the "Change To" field, Net.Create will automatically update your dataset for you: any nodes and edges using the original "Label" type will be updated to use the new "Change To" type.  This change is executed as soon as you click "Save Changes".  Your dataset file on disk will be updated immediately.
 
@@ -91,8 +91,8 @@ Extra blank labels will be removed when the template is saved.  Only the first b
 
 ### NOTES
 
-* If you inadvertently add a row and leave the "Label" field blank, the system will remove the row when it saves.
-* ~~The system automatically adds a "blank default" type option so that Node Types and Edge Types can be set to an un-selected blank state.  This is completely invisible to the user.~~ [DEPRECATED as of 5/2023: The default type is now directly editable, see 'Default "No Type Selected" Type' above.
+- If you inadvertently add a row and leave the "Label" field blank, the system will remove the row when it saves.
+- ~~The system automatically adds a "blank default" type option so that Node Types and Edge Types can be set to an un-selected blank state.  This is completely invisible to the user.~~ [DEPRECATED as of 5/2023: The default type is now directly editable, see 'Default "No Type Selected" Type' above.
 
 
 ## "Edit Current Template"
@@ -101,8 +101,8 @@ Clicking "Edit Current Template" will open the current template in the json-edit
 
 IMPORTANT:
 
-* EXPERTS ONLY!!! Do not edit the whole template if you do not know what you're doing!!! You can inadvertently break the template and dataset with the wrong change.
-* The form provides some context and help for each field.
+- EXPERTS ONLY!!! Do not edit the whole template if you do not know what you're doing!!! You can inadvertently break the template and dataset with the wrong change.
+- The form provides some context and help for each field.
 
 #### Missing Properties: Use "Object Properties"
 
@@ -148,8 +148,8 @@ This is probably the easiest way to create a new dataset and clone the template 
 
 All of the template editors will show a "Cancel" and "Save" buttons once you've started editing.
 
-* "Cancel" will exit the node type editing without saving the changes.
-* "Save" will save the template changes, apply them to the current dataset, and write the changes to the server.
+- "Cancel" will exit the node type editing without saving the changes.
+- "Save" will save the template changes, apply them to the current dataset, and write the changes to the server.
 
 Saves will overwrite the exisitng `<projectname>.template.toml` file.  The previous version will be saved with a timestamp, so it should be relatively easy to revert if you need to.  But we'll need to keep an eye on accumulating versions and perhaps figure out a solution for this.
 

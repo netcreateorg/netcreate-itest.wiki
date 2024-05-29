@@ -8,9 +8,9 @@ tested on clean Windows 10 Pro (version 1803 build 17134.345) running WSL Ubuntu
 ```
 NetCreate is a webapp that runs on a local area network (LAN) on MacOS (or on an Ubuntu server at Digital Ocean). The
 
-* You will **install** the code on a server computer (the "appserver" running on MacOS)
-* The appserver is **run** using the **Terminal** app by entering command-line instructions.
-* People access the app from client computers using the Chrome browser. They must be on the same LAN, but can be PC or Mac.
+- You will **install** the code on a server computer (the "appserver" running on MacOS)
+- The appserver is **run** using the **Terminal** app by entering command-line instructions.
+- People access the app from client computers using the Chrome browser. They must be on the same LAN, but can be PC or Mac.
 
 After **initial setup**, you'll need to **run** and occasionally **update** the software.
 
@@ -33,7 +33,7 @@ If you are installing on a clean system, you will need to install **[`Git`](http
 
 This project requires **[`brunch`](http://brunch.io/)**, a command-line build tool for managing code compilation. You'll need to install the brunch tool **once**:
 
-* enter `npm install -g brunch@^2.0.0` (NetCreate uses Brunch v2, so we specify the latest version 2.x.x here. Brunch 3.x.x is not compatible.)
+- enter `npm install -g brunch@^2.0.0` (NetCreate uses Brunch v2, so we specify the latest version 2.x.x here. Brunch 3.x.x is not compatible.)
 
 Here are the [supplemental notes](Installation-Notes-(Supplemental)) on the installation process and other useful dev tools. Or just contact Dave or Ben.
 
@@ -71,11 +71,11 @@ The template and data files for any networks you create are stored in this runti
 
 To run the project from the `build` directory.
 
-* open **Terminal** and `cd` to the project's `build` directory (e.g. `cd ~/dev/netcreate-2018/build`
-* enter `./nc.js --dataset=MyNetwork` where "MyNetwork" is either the name of a network with existing loki/template files in the runtime directory or a new network for which you would like to create these files. See the [User Guide](User-Guide) for more information.
+- open **Terminal** and `cd` to the project's `build` directory (e.g. `cd ~/dev/netcreate-2018/build`
+- enter `./nc.js --dataset=MyNetwork` where "MyNetwork" is either the name of a network with existing loki/template files in the runtime directory or a new network for which you would like to create these files. See the [User Guide](User-Guide) for more information.
     * Deprecated: To run a default network, use `npm run dev`. The template/loki files for a default network will not be automatically created and this command will likely return `error: Initialization error - Cannot find module` response and Net.Create will not run.
-* open Chrome on the same computer and browse to **localhost:3000**
-* optionally open Chrome on another computer on the same LAN and browser to the "client" address shown on the terminal output (you may need to scroll up to see it)
+- open Chrome on the same computer and browse to **localhost:3000**
+- optionally open Chrome on another computer on the same LAN and browser to the "client" address shown on the terminal output (you may need to scroll up to see it)
 
 **Reporting Problems:** For status messages, both Terminal and the Chrome Javascript console will emit information that may be helpful. If you **encounter a problem**, please grab a **screenshot of the problem** that shows the problem with the Terminal and console information and contact us.
 
@@ -90,17 +90,17 @@ Both the server and client sides will listen for a hearbeat from each other ever
 
 When the dev team releases a code update, you can use **Terminal** to do an update:
 
-* open **Terminal** and `cd` to the project `build` directory.
-* be sure you are in the right "branch" by entering `git status` (we use `dev` for latest test release)
-* enter `git pull` to update the source code
-* enter `npm run clean` to erase old compiled files "just in case"
-* Enter `npm ci` in case there are new libraries added
-* Enter `npm run dev` to run the project
+- open **Terminal** and `cd` to the project `build` directory.
+- be sure you are in the right "branch" by entering `git status` (we use `dev` for latest test release)
+- enter `git pull` to update the source code
+- enter `npm run clean` to erase old compiled files "just in case"
+- Enter `npm ci` in case there are new libraries added
+- Enter `npm run dev` to run the project
 
 NOTE: If you have **modified the source code** you will see a warning about losing changes. To do the `git pull` command, you will have to do one of the following first:
 
-* `git stash push` to keep changes you've made
-* `git reset --hard HEAD` to delete changes FOREVER
+- `git stash push` to keep changes you've made
+- `git reset --hard HEAD` to delete changes FOREVER
 
 NOTE: You can also do the `git pull` through the **SourceTree** app, which provides a GUI that is a little easier to use than the command line. This is what we actually for our day-to-day.
 
