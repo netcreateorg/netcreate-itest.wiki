@@ -45,7 +45,7 @@ You can edit the current template in a variety of ways:
 
 ## Locking Templates
 
-See [#200](../pull/200)
+See [#200](https://github.com/netcreateorg/netcreate-2018/pull/200)
 
 While editing templates, you cannot edit nodes or edges.  This is because changes to the Template can affect how Nodes and Edges behave and are displayed.  Changes to the template can also result in changes to the dataset (e.g. one node type is remapped to another node type).
 
