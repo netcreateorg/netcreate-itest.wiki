@@ -1,6 +1,6 @@
 PROJECT INFO
 
-- [Home](/netcreateorg/netcreate-2018/wiki)
+- [Home](Home)
 - [**Installation Guide**](Installation-Guide)
 - [Release Notes](Release-Notes)
 - [**User Guide**](User-Guide)

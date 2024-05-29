@@ -4,7 +4,7 @@ tested on macOS 10.15.5 (Catalina) system / Node 10.22
 
 WORK IN PROGRESS - UPDATED 08/15/2018
 tested on clean MacOS 10.13.6 (High Sierra) system
-tested on clean Windows 10 Pro (version 1803 build 17134.345) running WLS Ubuntu
+tested on clean Windows 10 Pro (version 1803 build 17134.345) running WSL Ubuntu
 ```
 NetCreate is a webapp that runs on a local area network (LAN) on MacOS (or on an Ubuntu server at Digital Ocean). The
 
@@ -14,7 +14,7 @@ NetCreate is a webapp that runs on a local area network (LAN) on MacOS (or on an
 
 After **initial setup**, you'll need to **run** and occasionally **update** the software.
 
-***If you are new to the command line or would like some entry-level guidance,*** we have a [Getting Started For Folks New To Technology guide](http://netcreate.org/documentation/) available that will offers some tips and tricks for installation and troubleshooting. Some initial documentation on Digital Ocean installation is available in the Getting-Started documentation.
+***If you are new to the command line or would like some entry-level guidance,*** we have a [Getting Started For Folks New To Technology guide](https://netcreate.org/documentation/#getting-started-for-folks-new-to-technology) available that will offers some tips and tricks for installation and troubleshooting. Some initial documentation on Digital Ocean installation is available in the Getting-Started documentation.
 
 ## Installing the Development Environment
 
@@ -46,12 +46,15 @@ In Terminal change your working directory to where you will be keeping the NetCr
 Clone the repo from Github:
 
 1. open **Terminal** app
-2. enter `cd ~/dev`
-3. enter `git clone https://github.com/netcreateorg/netcreate-2018.git` (you may be prompted to enter your github user/password)
-4. enter `cd netcreate-2018`
-5. enter `git checkout dev`
-6. enter `cd build`
-7. enter `npm ci`
+2. run `cd ~/dev` to go to your dev folder
+3. clone the repository (you may be prompted to enter your github user/password)
+```bash
+git clone https://github.com/netcreateorg/netcreate-itest.git
+cd netcreate-2018
+```
+4. switch to the dev branch: `git checkout dev`
+5. enter the build folder: `cd build`
+6. update Node packages: `npm ci`
 
 This should load all the dependencies from the Internet. It may take several minutes. This takes care of the installation of the code, so you will just be running and updating the project from this point on.
 

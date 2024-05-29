@@ -10,7 +10,7 @@ Currently we have:
 ***
 
 
-## Developer Read Me
+## Developer Readme
 
 If you are contributing code, we ask that you familiarize yourself with our standard practices, a modified [GitHub flow](https://guides.github.com/introduction/flow/) approach (which itself is based on [git-flow](https://nvie.com/posts/a-successful-git-branching-model/)):
 
