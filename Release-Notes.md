@@ -1,1 +1,1 @@
-See GitHub's [Releases](../../releases) Page.
+See GitHub's [Releases](../releases) Page.

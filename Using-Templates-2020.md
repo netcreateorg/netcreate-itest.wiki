@@ -1,4 +1,4 @@
-This is outdated documentation from version 1.3 circa 2020.  See [Using Templates](/Using-Templates) for current documentation.
+This is outdated documentation from version 1.3 circa 2020.  See [Using Templates](Using-Templates) for current documentation.
 
 
 
