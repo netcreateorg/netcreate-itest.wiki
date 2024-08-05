@@ -40,6 +40,8 @@ This project requires **[`brunch`](http://brunch.io/)**, a command-line build to
 
 Here are the [supplemental notes](Installation-Notes-(Supplemental)) on the installation process and other useful dev tools. Or just contact Dave or Ben.
 
+See also [nc-multiplex README](https://github.com/netcreateorg/nc-multiplex/blob/dev/ReadMe.md) for more information on starting Net.Create to support multiple graphs on a single server.
+
 ## Download and Run the Source Code
 
 ### First-Time Source Code Installation
