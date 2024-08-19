@@ -34,6 +34,8 @@ See [Pull Request #32](https://github.com/netcreateorg/netcreate-2018/pull/32) f
 
 Only admins are allowed to delete nodes.  To log in as an admin user, you must either be on localhost, e.g. ip = `127.0.0.1` or add `?admin=true` to the url.
 
+NOTE: If you're running [nc-multiplex](https://github.com/netcreateorg/nc-multiplex), the URL looks like this: `http://<domain-or-ip>/graph/SampleEventNetwork/#/?admin=true`
+
 # Standalone Mode
 
 ### Saving Data for Standalone Mode
