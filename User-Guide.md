@@ -69,6 +69,9 @@ NOTES:
 
 - To debug standalone mode, use `npm run package:debug` to get live updates
 
-### Caveats
+# Comments
 
-NOTES: Comments as implemented as of April 2024 requires login in order to track read/unread status.
+Some rough notes on comments:
+* Comments as implemented as of April 2024 requires login in order to track read/unread status.
+* See PR #133 [Comment UI First Pass](https://github.com/netcreateorg/netcreate-itest/pull/133#top) for initial implementation.
+* See PR #139 [Handling Comment Deletion](https://github.com/netcreateorg/netcreate-itest/issues/139) for how comments are deleted.
