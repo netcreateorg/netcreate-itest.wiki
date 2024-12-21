@@ -71,7 +71,7 @@ The `<project>.template.toml` file is associated with a specific project.  It de
 
 To generate a new `_default.template.toml` file:  
 1. Redefine any parameters in the `template-schema.js` file.
-2. Start Net.Create.
+2. Start Net.Create.  (make sure you quit and restart if you've made changes while the app is running)
 3. Go to the developer console.
 4. Type `ncRegenerateDefaultTemplate()` .
 5. A new `_default.template.toml` is generated and can be found in `./app-templates/_default.template.toml`
@@ -157,13 +157,13 @@ If you change the `template-schema.js` the `_default.template.toml` will no long
 
 This is easy to do with with a browser.
 
-1. Start Net.Create
+1. Start Net.Create (make sure you quit and restart if you've made changes while the app is running)
 2. In a browser window"
    1. load the app
    2. open a developer console
    3. enter `ncRegenerateDefaultTemplate()`
 
-This will generate a new `_default.template.toml` file in `/build/public/templates/_default.template.toml`.  You can then copy this to any new installs.
+This will generate a new `_default.template.toml` file in `./app-templates/_default.template.toml`.  You can then copy this to any new installs.
 
 ---
 ---
