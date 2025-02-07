@@ -6,6 +6,7 @@ PROJECT INFO
 - [**User Guide**](User-Guide)
   - [Using Templates](Using-Templates)
     - [Edit Template](Edit-Template)
+    - [Reference: Template Fields](Template-Fields) 
     - [Comment Templates](Comment-Template)
     - [Template Technical Overview](Template-Technical-Overview)
   - [Migrating Data](Migrating-Data)
