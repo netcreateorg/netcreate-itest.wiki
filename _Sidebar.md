@@ -9,6 +9,7 @@ PROJECT INFO
     - [Reference: Template Fields](Template-Fields) 
     - [Comment Templates](Comment-Template)
     - [Template Technical Overview](Template-Technical-Overview)
+  - [Filters](Filters)
   - [Migrating Data](Migrating-Data)
   - [Exporting Data](Export-Data)
   - [Importing Data](Import-Data)
