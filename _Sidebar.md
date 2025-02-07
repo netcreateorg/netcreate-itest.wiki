@@ -6,6 +6,7 @@ PROJECT INFO
 - [**User Guide**](User-Guide)
   - [Using Templates](Using-Templates)
     - [Edit Template](Edit-Template)
+    - [Comment Templates](Comment-Template)
     - [Template Technical Overview](Template-Technical-Overview)
   - [Migrating Data](Migrating-Data)
   - [Exporting Data](Export-Data)
