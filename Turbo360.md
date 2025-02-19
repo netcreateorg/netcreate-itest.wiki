@@ -29,3 +29,4 @@ Assuming you have already set up a Turbo360 account...
 - [ ] Project database files are in `/app-data/` -- these are the files that will be deployed.
    - [ ] So to update that you have to run `npm run package`
    - [ ] How do you define which project is active?  Use `/.nc.js` ?  does `netcreate-config.js` show the right project?
+- [ ] Does this always start with a blank db?  And you have to import data?
