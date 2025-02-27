@@ -1,6 +1,38 @@
 See PR [#322](https://github.com/netcreateorg/netcreate-itest/pull/322)
 
 
+## Edge `weight`
+
+Edges will display weights as `<weight> (<sum>)` where `<sum>` is the sum of all the weights that share the same `source` and `target` nodes.  The `<sum>` is not directional -- e.g. `A->B` and `B->A` are both summed when calculating sum.
+
+`<sum>` is used to determine the stroke width of the edge link.  AKA `size`.
+
+
+#### `edgeSizeMax` sets maximum stroke (visual only)
+
+Templates can define an `edgeSizeMax` value.  This is used to limit the stroke width of links in the graph view to keep links from overwhelming the graph.
+
+It does not affect the ability to enter weights larger than `edgeSizeMax` nor the sum of the weights in the `weight` field.
+
+#### Default Value
+You can set the `defaultValue` to something other than 1 if you want all edges to start with a larger weight.
+
+NOTES
+* `type = "weight"` is not necessary.  `nc-ui` and `NCEdgeTable` both determine display and sort times by referencing the built in `weight` field definition, rather than relying on a `type` parameter.
+
+```
+[edgeDefs.weight]
+type = "weight"
+defaultValue = 1
+displayLabel = "Weight"
+exportLabel = "Weight"
+help = "Weight of edge"
+includeInGraphTooltip = true
+isRequired = true
+isProvenance = false
+hidden = false
+```
+
 ## `infoOrigin` field
 
 `infoOrigin` is a special field.  Initially the value will be set to `Created by <createdby> on <created>`, but upon editing it behaves like a string field so you can edit the field to say anything you want.  Once you edit the field, the field behaves like a string field.
