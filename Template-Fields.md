@@ -21,7 +21,7 @@ System Fields
 - [`weight`](#edge-weight) -- Displays stroke width as the sum of all weights that share the same source and target nodes.
 
 Features
-- [Provenance Tab](#provenance-tab)
+- [Provenance Tab](#provenance-tab) -- Displays custom Provenance fields (e.g. `infoOrigin`) and [History](#history-section)
 
 ---
 ---
