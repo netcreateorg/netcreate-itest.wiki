@@ -1,5 +1,39 @@
 See PR [#322](https://github.com/netcreateorg/netcreate-itest/pull/322)
 
+# Field Types
+
+Basic Types
+
+- `string`
+- `number`
+- `select` -- popup menu value list
+
+Special Formatting
+
+- `markdown` -- special string field, allows use of markdown
+- `hdate` -- human date field, converts a string to a sortable, filterable number
+- [`infoOrigin`](#infoorigin-field) -- displays as "Created by TOKEN on DATE TIME", but can be edited
+
+System Fields
+
+- `timestamp` -- Allows built-in date fields to be sorted and filtered using human date field strings.  Not intended to be customized by users.
+- `node` -- Used internally to define source/target nodes in edges.  Not intended to be customized by users.
+- [`weight`](#edge-weight) -- Displays stroke width as the sum of all weights that share the same source and target nodes.
+
+Features
+- [Provenance Tab](#provenance-tab)
+
+---
+---
+
+
+## `infoOrigin` field
+
+`infoOrigin` is a special field.  Initially the value will be set to `Created by <createdby> on <created>`, but upon editing it behaves like a string field so you can edit the field to say anything you want.  Once you edit the field, the field behaves like a string field.
+
+`infoOrigin` honors both `isProvenance` and `hidden` parameters.
+
+---
 
 ## Edge `weight`
 
@@ -32,13 +66,7 @@ isRequired = true
 isProvenance = false
 hidden = false
 ```
-
-## `infoOrigin` field
-
-`infoOrigin` is a special field.  Initially the value will be set to `Created by <createdby> on <created>`, but upon editing it behaves like a string field so you can edit the field to say anything you want.  Once you edit the field, the field behaves like a string field.
-
-`infoOrigin` honors both `isProvenance` and `hidden` parameters.
-
+---
 
 ## Provenance Tab
 
