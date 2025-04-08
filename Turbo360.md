@@ -18,7 +18,7 @@ Assuming you have already set up a Turbo360 account...
 
 * Instructions for MEME can be found here: [PR #91](https://github.com/theRAPTLab/meme-2023/pull/91)
   [ReadMe](https://github.com/theRAPTLab/meme-2023/blob/4850de881b91568b89184dd15bef4dbfdf654ce7/README-Turbo360.md)
-* The `npm run package-turbo360` script basically does a `npm run package` first, and then the deploy script copies the `/public` folder to Turbo360.
+* The `npm run package-turbo360` script basically does a `npm run package` first, and then the deploy script copies the `/public` folder to the `/dist/public` folder, then `npm run deploy-turbo360` uploads the files to Turbo360.
 * To look up the name of the project, go to the console and type `NC_CONFIG`.  This will spit out the name of project file: 
 ```
 {dataset: 'demo', port: '3000', googlea: '0'}
