@@ -14,7 +14,7 @@ In general, you want to do this:
 ## 1. Admin: Prepare a "NetCreate (Blank)" template
 
 There should already be a "NetCreate (Blank)" template project.
-If you need to prepare a new one (e.g. because the code needs to be updated, you would deploy a new version to the "NetCreate (Blank)" instance).
+If you need to prepare a new one (e.g. because the code needs to be updated) you would deploy a new version to the "NetCreate (Blank)" instance.
 Assuming you really do want a blank project, you should not need to add any nodes or edges.
 
 ## 2. Researcher: Clone a new "Unit" from "NetCreate (Blank)"
