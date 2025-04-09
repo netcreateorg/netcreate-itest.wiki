@@ -27,6 +27,10 @@ To add starting nodes and edges to a project:
 - Import Edges (from csv)
 - Make the project cloneable
 
+
+> [!IMPORTANT]  
+> Once a project is cloned it is difficult to modify, so prepare the "Unit" project carefully.  Updating the code for a T360 Project instance is a time consuming manual process requiring a manual deployment of every project instance.
+
 ## 3. Researcher/Teacher: Clone a new "Project" from the "Unit" T360 template
 
 To prepare a new project instance from the "Unit" T360 Template, launch a new project from the "Unit" T360 Template.
