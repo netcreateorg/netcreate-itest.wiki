@@ -1,4 +1,4 @@
-PROJECT INFO
+## PROJECT INFO
 
 - [HOME](Home)
 - [Releases](../releases)
