@@ -1,9 +1,12 @@
 PROJECT INFO
 
-- [Home](Home)
+- [HOME](Home)
+- [Releases](../releases)
 - [**Installation Guide**](Installation-Guide)
-- [Release Notes](Release-Notes)
 - [**User Guide**](User-Guide)
+  - [Advanced Panel](Advanced-Panel)
+    - [Unlocking Advanced Panel](Advanced-Panel-Unlock)
+    - [User Tokens](User-Tokens)
   - [Using Templates](Using-Templates)
     - [Edit Template](Edit-Template)
     - [Reference: Template Fields](Template-Fields) 
@@ -15,6 +18,7 @@ PROJECT INFO
   - [Importing Data](Import-Data)
   - [Database Version Documentation](Database-Versions)
   - [Using Turbo360](Turbo360)
+  
 - [Documentation ToDo](Documentation-ToDo)
 - [Decision Log](Decision-Log)
 - [Useful Reading](Informative-Reads)
