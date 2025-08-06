@@ -9,8 +9,9 @@
     - [User Tokens](User-Tokens)
   - [Using Templates](Using-Templates)
     - [Edit Template](Edit-Template)
-    - [Reference: Template Fields](Template-Fields) 
-    - [Comment Templates](Comment-Template)
+    - Template Filed Types Reference: 
+        - [Standard Fields](Template-Fields) 
+        - [Comment Fields](Comment-Template)
     - [Template Technical Overview](Template-Technical-Overview)
   - [Filters](Filters)
   - [Migrating Data](Migrating-Data)
