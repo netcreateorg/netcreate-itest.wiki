@@ -11,6 +11,15 @@ Overview
 
 ## Defining the user experience
 
+- **Settings Panel** -- This is the main way that teachers will customize fields
+- **`<projname>.template.toml`** -- Manual editing of
+  - fields that can be set in **Settings Panel**
+  - 
+- **`_default.template.toml`** == Default settings for new projects.
+
+`Validation` -- on/off when manual editing
+
+
 Whether the field is visible and editable in the
 - Settings Panel
 - Node/Edge Editor / Node/Edge Table
