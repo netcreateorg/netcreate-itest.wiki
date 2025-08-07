@@ -9,6 +9,15 @@ Overview
 
 # How Templates Work
 
+## Defining the user experience
+
+Whether the field is visible and editable in the
+- Settings Panel
+- Node/Edge Editor / Node/Edge Table
+
+
+## Where things are defined
+
 There are multiple levels of template definitions:
 1. `server-template-schema.js` defines template fields for validation
 2. `_default.template.toml` section on `[_ui.*]` defines the fields that can be set in the **Settings Panel** for newly created projects
