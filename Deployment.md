@@ -13,8 +13,8 @@ See [Running `nc-multiplex` on DigitalOcean](https://github.com/netcreateorg/nc-
 This manual setup process has been semi-automated.  The "easiest" way to manage a fleet of Net.Create droplets is to use Terraform and Ansible.
 
 See the following private repos for details on how to define and provision a fleet of DigitalOcean droplets with `nc-multiplex` and `netcreate-itest`.
-- [`nc-terraform-cloud-mgr`](https://github.com/netcreateorg/nc-terraform-cloud-mgr/)
-- [`nc-app-config`](https://github.com/netcreateorg/nc-app-config/)
+- Terraform Cloud Manager
+- Ansible Application Config
 
 
 
