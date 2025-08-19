@@ -47,12 +47,26 @@ NOTES:
 ## How Standalone Mode Works
 
 Overview
-- When you run `npm run package`, static files are generated in the `/public` folder.
+- When you run `npm run package`
+  1. `*.json` and `standalone-db.json` files are created using the current database (as defined in `NC_CONFIG`).
+  2. `*.template.toml` and `standalone.template.toml` files are copied from the current database.
+  3. static files are generated in the `/public` folder.
+  4. db and template files in `/app-data` are copied over to `/public/data`
 - Copy these to a static web server and point the browser at the index.html file.
 
 The database that is generated is the current dataset as defined in your `NC_CONFIG`.  e.g. if you used `./nc.js --dataset=tacitus` to create the database, when you run `npm run package` and start your static server, the dataset will be `tacitus`.  This is saved as `standalone-db.json` and `standalone.template.toml`.
 
-If you use Joshua's override to define a dataset in the static serve URL, then two things have to happen...
+As of Aug 2025, things are a little more complicated because `*.json` files are no longer actively used in the database.  If you want to use Joshua's override to define a dataset in the static serve URL, you need to first create the new graph, and then use `npm run package` to  get the system to create a database `.json` file and copy the static files over.  Any files in `/app-data` are automatically copied over to `/public/data`.
+
+> [!WARNING]
+> `npm run package` will overwrite both the current dataset's `*.json` and `*.template.toml` as well as the `standalone-db.json` and `standalone.template.toml` files.
+
+To use the `dataset` override, you need to:
+1. `./nc.js --dataset=<yourdb>` -- Make sure the database gets created and that `NC_CONFIG` is set.  Running `nc.js` will do this.
+2. `npm run package` -- This should create and copy both `<yourdb>.json` and `<yourdb>.template.toml` files into `/app-data`, and then `/public/data`
+3. Set up your server
+4. Point your browser at the dataset: `http://< server >/?dataset=<yourdb>`
+
 
 
 | Method | Static URL | Source Data | "Packaged" Location | Public Location | 
