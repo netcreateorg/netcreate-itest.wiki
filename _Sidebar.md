@@ -19,6 +19,7 @@
   - [Importing Data](Import-Data)
   - [Database Version Documentation](Database-Versions)
   - [Deployment](Deployment)
+  - [Standalone Mode](Standalone)
   - [Using Turbo360](Turbo360)
 - [Documentation ToDo](Documentation-ToDo)
 - [Decision Log](Decision-Log)
