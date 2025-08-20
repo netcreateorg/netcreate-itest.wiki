@@ -1,3 +1,5 @@
+# Deploying to DigitalOcean
+
 Deployment is not officially supported on DigitalOcean (for security reasons), but it is possible.
 
 ## Deploying by hand: Deploying `nc-multiplex` to DigitalOcean
