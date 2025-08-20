@@ -14,12 +14,14 @@
         - [Comment Fields](Comment-Template)
     - [Template Technical Overview](Template-Technical-Overview)
   - [Filters](Filters)
-  - [Migrating Data](Migrating-Data)
-  - [Exporting Data](Export-Data)
-  - [Importing Data](Import-Data)
+  - Import/Export
+    - [Exporting Data](Export-Data)
+    - [Importing Data](Import-Data)
   - [Database Version Documentation](Database-Versions)
-  - [Deployment](Deployment)
-  - [Standalone Mode](Standalone)
+  - Deployment
+    - [Capacity/Load Test](Capacity)
+    - [Deploying to DigitalOcean](Deployment)
+    - [Standalone Mode](Standalone)
   - [Using Turbo360](Turbo360)
 - [Documentation ToDo](Documentation-ToDo)
 - [Decision Log](Decision-Log)
@@ -40,3 +42,6 @@
 - [Debugging Guide](Debugging-HowTo)
 - [D3 Best Practices](D3-Best-Practices)
 - [Git and GitHub Primer](GitHub)
+
+## ARCHIVE / DEPRECATED
+- [Migrating Data](Migrating-Data) -- Deprecated
