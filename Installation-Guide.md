@@ -27,12 +27,24 @@ If you are installing on a clean system, you will need to install **[`Git`](http
 2. enter `xcode-select --install` (accept dialog box, then wait for install to complete)
 3. enter `cd ~; mkdir dev` (creates a 'dev' directory in your user folder)
 4. enter `touch .zshrc` (if you are running macos earlier than Catalina, use `touch .bash_profile` instead)
-4. enter `mkdir .nvm` (creates important folder for next step)
+4. enter `mkdir .nvm` (creates important folder for next step).
 5. enter `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | zsh` (install nvm; double-check that this is up-to-date on [official nvm install page](https://github.com/creationix/nvm#installation)). (if you are running macos earlier than Catalina, replace the `zsh` at the end of this command with `bash`)
 6. enter `cd dev` (switch to your 'dev' folder)
-7. enter `nvm install 10.22` (install our required version of NodeJS)
-8. enter `nvm use 10.22` (tell system to use NodeJS 10.22 for this directory)
-10. enter `nvm default 10.22` so nvm remembers your choice for every session
+7. enter `nvm install`. This will use an existing file in the Github repo that indicates our required version of NodeJS.
+8. enter `nvm use`. This confirms that the compile process will use the correct version of NodeJS that was installed in step 7.
+
+
+*At step 7, if you get a message that the command 'npm' cannot be found*:
+1. create a .zprofile (`touch .zprofile`) and add the following lines to the newly-created .zprofile file:
+```
+   export NVM_DIR="$HOME/.nvm"
+   [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
+   [ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+   export PATH=/usr/local/share/npm/b> in:$PATH
+```
+2. Quit your terminal, reopen it to load the new zshrc and zprofile settings.
+3. Re-run the `nvm install` command.
+
 
 This project requires **[`brunch`](http://brunch.io/)**, a command-line build tool for managing code compilation. You'll need to install the brunch tool **once**:
 
