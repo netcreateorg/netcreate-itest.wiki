@@ -19,3 +19,26 @@ See the following private repos for details on how to define and provision a fle
 - Ansible Application Config
 
 
+## Updating netcreate-itest
+
+In general, you should always use `infrastructure.yaml` edits to set/change branches and tags.  But if for some reason you need to do a hotifx an individual droplet, you need to rebuild the app and restart graphs.
+
+>[!WARNING]
+> Updating the branch manually could potentially break your server the next time you do an infrastructure update due to the mismatch
+> between the infrastructure definition and what is currently running on the droplet.  USE CAUTION!
+
+```
+cd nc-multiplex/netcreate-itest
+git fetch
+git checkout <branch/tag>
+git pull
+npm ci
+npm run package                 # CRITICAL STEP!  (also updates git info)
+# stop all graphs
+
+# Restart nc-multiplex
+pm2 stop start-nc-multiplex-ssl.sh
+pm2 start start-nc-multiplex-ssl.sh
+
+# Re-open any graphs
+```
