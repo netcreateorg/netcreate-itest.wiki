@@ -1,3 +1,20 @@
+> [!IMPORTANT!] 
+> DEPRECATED
+> As of 2025-09, templates have been significantly revamped.
+> See the following PRs for more info:
+> - #450
+> - #414
+> - #406
+> - #400
+>
+> See [Template Technical Documentation](Template-Technical-Documentation) for current documentaiton
+
+
+---
+---
+---
+
+
 How templates are defined in code.
 
 **AUDIENCE**: Developers-only.  
