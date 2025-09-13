@@ -1,4 +1,4 @@
-> [!IMPORTANT!] 
+> [!IMPORTANT] 
 > DEPRECATED
 > As of 2025-09, templates have been significantly revamped.
 > See the following PRs for more info:
