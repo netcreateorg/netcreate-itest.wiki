@@ -12,7 +12,8 @@
     - Template Filed Types Reference: 
         - [Standard Fields](Template-Fields) 
         - [Comment Fields](Comment-Template)
-    - [Template Technical Overview](Template-Technical-Overview)
+    - [Template Technical Documentation](Template-Technical-Documentation)
+    - [~Template Technical Overview~](Template-Technical-Overview) *deprecated*
   - [Filters](Filters)
   - Import/Export
     - [Exporting Data](Export-Data)
