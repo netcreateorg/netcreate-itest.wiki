@@ -24,15 +24,14 @@ After **initial setup**, you'll need to **run** and occasionally **update** the 
 If you are installing on a clean system, you will need to install **[`Git`](https://git-scm.com/)** and **[`Node`](https://nodejs.org/en/)** (as managed by **[`nvm`](https://github.com/creationix/nvm/#installation)**). 
 
 1. open **Terminal** app
-2. enter `xcode-select --install` (accept dialog box, then wait for install to complete)
-3. enter `cd ~; mkdir dev` (creates a 'dev' directory in your user folder)
-4. enter `touch .zshrc` (if you are running macos earlier than Catalina, use `touch .bash_profile` instead)
-4. enter `mkdir .nvm` (creates important folder for next step).
-5. enter `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | zsh` (install nvm; double-check that this is up-to-date on [official nvm install page](https://github.com/creationix/nvm#installation)). (if you are running macos earlier than Catalina, replace the `zsh` at the end of this command with `bash`)
-6. enter `cd dev` (switch to your 'dev' folder)
-7. enter `nvm install`. This will use an existing file in the Github repo that indicates our required version of NodeJS.
-8. enter `nvm use`. This confirms that the compile process will use the correct version of NodeJS that was installed in step 7.
-
+1. enter `xcode-select --install` (accept dialog box, then wait for install to complete)
+1. enter `touch .zshrc` (if you are running macos earlier than Catalina, use `touch .bash_profile` instead)
+1. enter `mkdir .nvm` (creates important folder for next step).
+1. enter `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | zsh` (install nvm; double-check that this is up-to-date on [official nvm install page](https://github.com/creationix/nvm#installation)). (if you are running macos earlier than Catalina, replace the `zsh` at the end of this command with `bash`)
+1. enter `mkdir netcreate` (creates important folder for next step). *This is where your Net.Create install will live. Put this somewhere you'll remember it and name it clearly.*
+1. enter `cd netcreate` (switch to your `netcreate` folder, or to wherever you created the folder to hold your Net.Create install. We'll refer to it as `netcreate` from here forward)
+1. enter `nvm install`. This will use an existing file in the Github repo that indicates our required version of NodeJS.
+1. enter `nvm use`. This confirms that the compile process will use the correct version of NodeJS that was installed in step 7.
 
 *At step 7, if you get a message that the command 'npm' cannot be found*:
 1. create a .zprofile (`touch .zprofile`) and add the following lines to the newly-created .zprofile file:
@@ -63,13 +62,13 @@ In Terminal change your working directory to where you will be keeping the NetCr
 Clone the repo from Github:
 
 1. open **Terminal** app
-2. run `cd ~/dev` to go to your dev folder
+2. run `cd ~/netcreate` to go to the folder you created to hold your Net.Create install
 3. clone the repository (you may be prompted to enter your github user/password)
 ```bash
 git clone https://github.com/netcreateorg/netcreate-itest.git
 cd netcreate-itest
 ```
-4. switch to the dev branch: `git checkout dev`
+4. switch to the dev branch: `git checkout dev` . *Note that this runs the `dev` branch of Net.Create, which is the most stable current working branch. If you'd like to try a more recent, potentially less stable, version with more features, check the [branch list](https://github.com/netcreateorg/netcreate-itest/branches) and find the most-recently-updated branch that does not have "dev-" as a prefix in the branch name.*
 5. enter the build folder: `cd build`
 6. update Node packages: `npm ci`
 
@@ -79,16 +78,16 @@ This should load all the dependencies from the Internet. It may take several min
 
 Before you run Net.Create for the first time, you also need to create a `runtime` directory in the `build` directory, which contains your individual user data and template files. The install process does not automatically create this directory.
 
-1. enter `cd ~/dev/netcreate-itest/build/`
+1. enter `cd ~/netcreate/netcreate-itest/`
 2. enter `mkdir runtime`
 
 The template and data files for any networks you create are stored in this runtime folder. 
 
 ### Running NetCreate
 
-To run the project from the `build` directory.
+To run the project from the `netcreate-itest` directory.
 
-- open **Terminal** and `cd` to the project's `build` directory (e.g. `cd ~/dev/netcreate-itest/build`
+- open **Terminal** and `cd` to the project's directory (e.g. `cd ~/netcreate/netcreate-itest/`
 - enter `./nc.js --dataset=MyNetwork` where "MyNetwork" is either the name of a network with existing loki/template files in the runtime directory or a new network for which you would like to create these files. See the [User Guide](User-Guide) for more information.
     * Deprecated: To run a default network, use `npm run dev`. The template/loki files for a default network will not be automatically created and this command will likely return `error: Initialization error - Cannot find module` response and Net.Create will not run.
 - open Chrome on the same computer and browse to **localhost:3000**
