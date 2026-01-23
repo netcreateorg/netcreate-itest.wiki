@@ -19,7 +19,7 @@ See the following private repos for details on how to define and provision a fle
 - Ansible Application Config
 
 
-## Updating netcreate-itest
+### Updating netcreate-itest
 
 In general, you should always use `infrastructure.yaml` edits to set/change branches and tags.  But if for some reason you need to do a hotifx an individual droplet, you need to rebuild the app and restart graphs.
 
@@ -42,3 +42,16 @@ pm2 start start-nc-multiplex-ssl.sh
 
 # Re-open any graphs
 ```
+
+### SSL Certificate Renewal
+
+`app-config` should renew Let'sEncrypt certificates on a cron job.  As of 2026-01-23, `nc-app-config` is behind `meme-app-config` and does not autorenew.  If you need to manually renew, use the droplet console to log in and:
+
+```
+certbot renew   --config-dir /mnt/letsencrypt_vol/letsencrypt/etc   --work-dir /mnt/letsencrypt_vol/letsencrypt/work   --logs-dir /mnt/letsencrypt_vol/letsencrypt/logs
+systemctl reload nginx
+```
+
+
+See also SSL Certificate Expiration: "Your connection is not private" [#1](https://github.com/theRAPTLab/app-config/issues/1)
+
