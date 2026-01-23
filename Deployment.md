@@ -53,5 +53,5 @@ systemctl reload nginx
 ```
 
 
-See also SSL Certificate Expiration: "Your connection is not private" [#1](https://github.com/theRAPTLab/app-config/issues/1)
+See also SSL Certificate Expiration: ["Your connection is not private" #1](https://github.com/theRAPTLab/app-config/issues/1)
 
